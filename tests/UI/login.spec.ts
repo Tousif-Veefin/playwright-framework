@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../../pages/LoginPage';
 
-test('Verify user login', async ({ page }) => {
+test('Verify user login New', async ({ page }) => {
 
     const loginPage = new LoginPage(page);
 
