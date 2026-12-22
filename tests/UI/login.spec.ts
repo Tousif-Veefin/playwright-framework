@@ -7,7 +7,7 @@ test('Verify user login', async ({ page }) => {
 
     await page.goto(process.env.URL!);
 
-    await loginPage.login(process.env.CUSTOMERID!, process.env.PASSWORD!);
+    await loginPage.login(process.env.CUSTOMER_ID!, process.env.PASSWORD!);
 
     // Temporary verification
     await expect(page).toHaveURL('https://playwrightpad.in/sandbox/banking');
